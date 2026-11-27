@@ -6,7 +6,7 @@ export function ContestForm() {
     const { 
         register, 
         handleSubmit, 
-        formState: { isSubmitting },
+        formState: { errors, isSubmitting },
         } = useForm({
         resolver: zodResolver(contestSchema),       
         defaultValues: {
@@ -35,21 +35,25 @@ export function ContestForm() {
             <div>
                 <label htmlFor="name">First name</label>
                 <input id="name" {...register("name")} />
+                {errors.name && <p>{errors.name.message}</p>}
             </div>
 
             <div>
                 <label htmlFor="surname">Last name</label>
                 <input id="surname" {...register("surname")} />
+                {errors.surname && <p>{errors.surname.message}</p>}
             </div>
 
             <div>
                 <label htmlFor="email">Email</label>
                 <input id="email" type="email" {...register("email")} />
+                {errors.email && <p>{errors.email.message}</p>}
             </div>
 
             <div>
                 <label htmlFor="age">Age</label>
                 <input id="age" type="number" {...register("age")} />
+                {errors.age && <p>{errors.age.message}</p>}
             </div>
 
             <div>
@@ -59,6 +63,7 @@ export function ContestForm() {
                     <option key={lvl} value={lvl}>{lvl}</option>
                 ))}
                 </select>
+                {errors.level && <p>{errors.level.message}</p>}
             </div>
 
             <div>
@@ -68,21 +73,25 @@ export function ContestForm() {
                     <option key={cat} value={cat}>{cat}</option>
                 ))}
                 </select>
+                {errors.category && <p>{errors.category.message}</p>}
             </div>
 
             <div>
                 <label htmlFor="photoTitle">Photo title</label>
                 <input id="photoTitle" {...register("photoTitle")} />
+                {errors.photoTitle && <p>{errors.photoTitle.message}</p>}
             </div>
 
             <div>
                 <label htmlFor="photoUrl">Photo URL</label>
                 <input id="photoUrl" type="url" {...register("photoUrl")} />
+                {errors.photoUrl && <p>{errors.photoUrl.message}</p>}
             </div>
 
             <div>
                 <label htmlFor="description">Description</label>
                 <textarea id="description" {...register("description")} />
+                {errors.description && <p>{errors.description.message}</p>}
             </div>
 
             <div>
@@ -90,6 +99,7 @@ export function ContestForm() {
                 <input type="checkbox" {...register("acceptsRules")} />
                 I own the copyright
                 </label>
+                {errors.acceptsRules && <p>{errors.acceptsRules.message}</p>}
             </div>
 
             <div>
@@ -97,8 +107,8 @@ export function ContestForm() {
                 <input type="checkbox" {...register("acceptsTerms")} />
                 I accept the terms
                 </label>
+                {errors.acceptsTerms && <p>{errors.acceptsTerms.message}</p>}
             </div>
-            
             <button type="submit" disabled={isSubmitting}>
                 {isSubmitting ? "Submitting..." : "Submit entry"}
             </button>
