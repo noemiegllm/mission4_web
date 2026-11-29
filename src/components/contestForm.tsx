@@ -1,8 +1,11 @@
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { type ContestFormValues, contestSchema, listCategories, listLevels } from "../schemas/photoContestSchema";
+//import { useQueryClient } from "@tanstack/react-query";
+import { createSubmission } from "../services/submissionService";
 
 export function ContestForm() {
+    //const queryClient = useQueryClient();
     const { 
         register, 
         handleSubmit, 
@@ -26,7 +29,8 @@ export function ContestForm() {
 
     async function onSubmit(data: ContestFormValues) { 
         console.log("Valid submission:", data);
-        await new Promise((r) => setTimeout(r, 800)); 
+        await createSubmission(data);
+        //await new Promise((r) => setTimeout(r, 800)); 
     }
 
     return (
