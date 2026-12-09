@@ -41,6 +41,20 @@
       "acceptsRules": true,
       "acceptsTerms": true,
       "id": "3nvN17yFmXw"
+    },
+    {
+      "name": "Laurence",
+      "surname": "Mangione",
+      "email": "laurence.mangione@orange.fr",
+      "age": 60,
+      "level": "semi-professional",
+      "category": "Street",
+      "photoTitle": "Movement of a crowed place",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQco0g_w5Q2O6MC6fIsG-9XY26en1NzHcq41oRojSZkqg&s=10",
+      "description": "The crowd gathers for the national holiday",
+      "acceptsRules": true,
+      "acceptsTerms": true,
+      "id": "RWGHSkd7HeM"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

@@ -67,12 +67,7 @@ export function ContestForm() {
 
       <div>
         <label htmlFor="surname">Last name</label>
-        <input
-          id="surname"
-          {...register("surname")}
-          aria-invalid={!!errors.surname}
-          aria-describedby={errors.surname ? "surname-error" : undefined}
-        />
+        <input id="surname" {...register("surname")} aria-invalid={!!errors.surname} aria-describedby={errors.surname ? "surname-error" : undefined}/>
         {errors.surname && (
           <p id="surname-error" role="alert">
             {errors.surname.message}
@@ -82,13 +77,7 @@ export function ContestForm() {
 
       <div>
         <label htmlFor="email">Email</label>
-        <input
-          id="email"
-          type="email"
-          {...register("email")}
-          aria-invalid={!!errors.email}
-          aria-describedby={errors.email ? "email-error" : undefined}
-        />
+        <input id="email" type="email" {...register("email")} aria-invalid={!!errors.email} aria-describedby={errors.email ? "email-error" : undefined}/>
         {errors.email && (
           <p id="email-error" role="alert">
             {errors.email.message}
@@ -98,13 +87,7 @@ export function ContestForm() {
 
       <div>
         <label htmlFor="age">Age</label>
-        <input
-          id="age"
-          type="number"
-          {...register("age")}
-          aria-invalid={!!errors.age}
-          aria-describedby={errors.age ? "age-error" : undefined}
-        />
+        <input id="age" type="number" {...register("age")} aria-invalid={!!errors.age} aria-describedby={errors.age ? "age-error" : undefined}/>
         {errors.age && (
           <p id="age-error" role="alert">
             {errors.age.message}
@@ -114,12 +97,7 @@ export function ContestForm() {
 
       <div>
         <label htmlFor="level">Level</label>
-        <select
-          id="level"
-          {...register("level")}
-          aria-invalid={!!errors.level}
-          aria-describedby={errors.level ? "level-error" : undefined}
-        >
+        <select id="level" {...register("level")} aria-invalid={!!errors.level} aria-describedby={errors.level ? "level-error" : undefined}>
           {listLevels.map((lvl) => (
             <option key={lvl} value={lvl}>
               {lvl}
@@ -135,12 +113,7 @@ export function ContestForm() {
 
       <div>
         <label htmlFor="category">Category</label>
-        <select
-          id="category"
-          {...register("category")}
-          aria-invalid={!!errors.category}
-          aria-describedby={errors.category ? "category-error" : undefined}
-        >
+        <select id="category" {...register("category")} aria-invalid={!!errors.category} aria-describedby={errors.category ? "category-error" : undefined}>
           {listCategories.map((cat) => (
             <option key={cat} value={cat}>
               {cat}
@@ -156,12 +129,7 @@ export function ContestForm() {
 
       <div>
         <label htmlFor="photoTitle">Photo title</label>
-        <input
-          id="photoTitle"
-          {...register("photoTitle")}
-          aria-invalid={!!errors.photoTitle}
-          aria-describedby={errors.photoTitle ? "photoTitle-error" : undefined}
-        />
+        <input id="photoTitle" {...register("photoTitle")} aria-invalid={!!errors.photoTitle} aria-describedby={errors.photoTitle ? "photoTitle-error" : undefined}/>
         {errors.photoTitle && (
           <p id="photoTitle-error" role="alert">
             {errors.photoTitle.message}
@@ -171,13 +139,7 @@ export function ContestForm() {
 
       <div>
         <label htmlFor="photoUrl">Photo URL</label>
-        <input
-          id="photoUrl"
-          type="url"
-          {...register("photoUrl")}
-          aria-invalid={!!errors.photoUrl}
-          aria-describedby={errors.photoUrl ? "photoUrl-error" : undefined}
-        />
+        <input id="photoUrl" type="url" {...register("photoUrl")} aria-invalid={!!errors.photoUrl} aria-describedby={errors.photoUrl ? "photoUrl-error" : undefined}/>
         {errors.photoUrl && (
           <p id="photoUrl-error" role="alert">
             {errors.photoUrl.message}
@@ -187,12 +149,7 @@ export function ContestForm() {
 
       <div>
         <label htmlFor="description">Description</label>
-        <textarea
-          id="description"
-          {...register("description")}
-          aria-invalid={!!errors.description}
-          aria-describedby={errors.description ? "description-error" : undefined}
-        />
+        <textarea id="description" {...register("description")} aria-invalid={!!errors.description} aria-describedby={errors.description ? "description-error" : undefined} />
         {errors.description && (
           <p id="description-error" role="alert">
             {errors.description.message}
@@ -202,12 +159,7 @@ export function ContestForm() {
 
       <div>
         <label>
-          <input
-            type="checkbox"
-            {...register("acceptsRules")}
-            aria-invalid={!!errors.acceptsRules}
-            aria-describedby={errors.acceptsRules ? "acceptsRules-error" : undefined}
-          />
+          <input type="checkbox" {...register("acceptsRules")} aria-invalid={!!errors.acceptsRules} aria-describedby={errors.acceptsRules ? "acceptsRules-error" : undefined}/>
           I own the copyright
         </label>
         {errors.acceptsRules && (
@@ -219,12 +171,7 @@ export function ContestForm() {
 
       <div>
         <label>
-          <input
-            type="checkbox"
-            {...register("acceptsTerms")}
-            aria-invalid={!!errors.acceptsTerms}
-            aria-describedby={errors.acceptsTerms ? "acceptsTerms-error" : undefined}
-          />
+          <input type="checkbox" {...register("acceptsTerms")} aria-invalid={!!errors.acceptsTerms} aria-describedby={errors.acceptsTerms ? "acceptsTerms-error" : undefined} />
           I accept the terms
         </label>
         {errors.acceptsTerms && (
