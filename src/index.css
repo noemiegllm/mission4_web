@@ -109,3 +109,25 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+main.app-container,
+section.card,
+h1,
+h2,
+label,
+li {
+  color: #f3f4f6 !important;
+}
+
+section.card a {
+  color: #f59e0b !important;
+}
+
+input[type="checkbox"] {
+  width: auto !important;
+  margin-right: 0.4rem;
+}
+
+label:has(input[type="checkbox"]) {
+  flex-direction: row !important;
+  align-items: center;
+}

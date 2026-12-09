@@ -13,7 +13,7 @@ export const contestSchema = z
       .min(18, "You must be of legal age"),
     level: z.enum(listLevels, {error : "Please select your experience level"}),
     category : z.enum(listCategories, {error : "Please select a contest category"}),
-    photoTitle : z.string(),
+    photoTitle : z.string().min(2, "The title is too short"),
     photoUrl: z.url("Please enter a valid url"),
     description: z
       .string()
@@ -25,7 +25,7 @@ export const contestSchema = z
 .refine(
   (data) => {
     if (data.level === "semi-professional" || data.level === "professional") {
-      return Boolean(data.description && data.description.trim().length <= 10);
+      return Boolean(data.description && data.description.trim().length >= 15);
     }
     return true;
   },

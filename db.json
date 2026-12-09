@@ -7,26 +7,40 @@
       "age": 20,
       "level": "amateur",
       "category": "Animals",
-      "photoTitle": "Le demi-deuil",
-      "photoUrl": "https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fwww.gammvert.fr%2Fconseils-idees%2Ftout-savoir-sur-les-papillons&ved=0CBcQjRxqFwoTCOC4zvmWrpgDFQAAAAAdAAAAABA4&opi=89978449",
+      "photoTitle": "Butterfly Azurée",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJiBc5JnU_5Ic4032XhdPKUfbrJ-hphWtzMJAKVmogbw&s=10",
       "description": "",
       "acceptsRules": true,
       "acceptsTerms": true,
-      "id": "1YPtGpktHjM"
+      "id": "MBwBd7FG1YI"
     },
     {
-      "name": "Jean-michel",
+      "name": "Jean-Michel",
       "surname": "Guillaume",
-      "email": "jeanmichel.guillaume@gmail.com",
+      "email": "noemie.guillaume@gmail.com",
       "age": 57,
-      "level": "semi-professional",
-      "category": "Black and White",
-      "photoTitle": "Le musée du louvre",
-      "photoUrl": "https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fwww.gammvert.fr%2Fconseils-idees%2Ftout-savoir-sur-les-papillons&ved=0CBcQjRxqFwoTCOC4zvmWrpgDFQAAAAAdAAAAABA4&opi=89978449",
-      "description": "Photo p",
+      "level": "amateur",
+      "category": "Animals",
+      "photoTitle": "Butterfly grand tabac",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBAjYMuGL00D8GQEuz2xiIXKeM27Un7FazVNrBAKsivw&s=10",
+      "description": "ff",
       "acceptsRules": true,
       "acceptsTerms": true,
-      "id": "JD4zitcr4c0"
+      "id": "-LmorDNmwdw"
+    },
+    {
+      "name": "Pauline",
+      "surname": "Charra",
+      "email": "pauline.charra@gmail.com",
+      "age": 26,
+      "level": "professional",
+      "category": "Landscape",
+      "photoTitle": "Landscape in Winter",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7ZSXlDty3ohdIf29ovWtNXxPFlDrlwCgttmj11d17pk8CqjW6WhZTrnQb&s=10",
+      "description": "Beautiful landscape in winter.",
+      "acceptsRules": true,
+      "acceptsTerms": true,
+      "id": "3nvN17yFmXw"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
