@@ -55,6 +55,34 @@
       "acceptsRules": true,
       "acceptsTerms": true,
       "id": "RWGHSkd7HeM"
+    },
+    {
+      "name": "Léo",
+      "surname": "Alanic",
+      "email": "leo.alanic@gmail.com",
+      "age": 33,
+      "level": "professional",
+      "category": "Landscape",
+      "photoTitle": "The third pyramid",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXy3CSfnBUl0gcXOhyiKrG5BvQLXi6gN_lL68W5wS91g&s=10",
+      "description": "This is the third pyramid.",
+      "acceptsRules": true,
+      "acceptsTerms": true,
+      "id": "5Uo2QnJcBRk"
+    },
+    {
+      "name": "Yann",
+      "surname": "Joubert",
+      "email": "yann.joubert@orange.fr",
+      "age": 29,
+      "level": "semi-professional",
+      "category": "Street",
+      "photoTitle": "Hometown",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc0dgAWr2NCp4X19e9Q5hZ4s6HExMzaPmGFoR2NV9deNRFRy70gE5bN_o&s=10",
+      "description": "A random area from my home town.",
+      "acceptsRules": true,
+      "acceptsTerms": true,
+      "id": "NmPA3U1GiZY"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
